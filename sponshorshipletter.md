@@ -9,6 +9,7 @@ Below is a sample letter to send to the ECA director when the club requires spon
 
 **What to include/replace:**
 - Fill out the proper names, events, and dates in place of the placeholder angle brackets (`<EXAMPLE>`).
+- Replace the letterhead block with the official club letterhead
 - Highlight the advantages of attending the event for both the club and the school. Note that the actual advantages may be vastly different from the ones written here.
 - Ensure full transparency for the handling of the funds.
 - Reassure that the mentors at hand (if any) are experienced and trustworthy.
